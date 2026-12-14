@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<meta name="theme-color" content="#07111f"><meta name="description" content="Flight Simulator Enterprise — simulador 3D experimental de voo.">
+<link rel="manifest" href="manifest.webmanifest"><link rel="stylesheet" href="styles.css">
+<title>Flight Simulator Enterprise | ULTRA</title>
+</head>
+<body>
+<div id="sim">
+  <canvas id="view"></canvas>
+  <div class="topbar">
+    <div class="brand"><span class="brandmark">✦</span><div><b>FLIGHT SIMULATOR</b><small>ENTERPRISE <i>ULTRA</i></small></div></div>
+    <div class="topstats"><span><em>SIM</em> <b id="simState">READY</b></span><span><em>UTC</em> <b id="clock">--:--:--</b></span><span class="live"><i></i> LIVE WORLD</span></div>
+    <button class="iconbtn" id="settingsBtn" aria-label="Configurações">⚙</button>
+  </div>
+  <div class="leftpanel glass">
+    <div class="eyebrow">FLIGHT DATA</div><div class="bigread"><span id="speed">000</span><small> KTS</small></div>
+    <div class="readgrid">
+      <div><label>ALTITUDE</label><b id="alt">0000 <small>FT</small></b></div>
+      <div><label>VERTICAL SPEED</label><b id="vs">+000 <small>FPM</small></b></div>
+      <div><label>HEADING</label><b id="hdg">000°</b></div>
+      <div><label>THROTTLE</label><b id="thr">065%</b></div>
+    </div>
+    <div class="attitude"><div class="att-label">ATTITUDE INDICATOR</div><div class="att-window"><div class="att-sky" id="attSky"><div class="horizon"></div><span class="pitch p1">10</span><span class="pitch p2">10</span></div><div class="att-fixed"><span></span><b>◆</b><span></span></div></div><div class="att-scale"><span>UP</span><span>LEVEL</span><span>DOWN</span></div></div>
+    <div class="systems"><div><span class="dot green"></span> ENGINE <b id="engineStatus">RUNNING</b></div><div><span class="dot green"></span> FLIGHT MODEL <b>ACTIVE</b></div></div>
+  </div>
+  <div class="rightpanel glass">
+    <div class="eyebrow">AIRCRAFT CONFIGURATION</div>
+    <div class="aircraft-name">CESSNA <strong>172</strong><small>SKYHAWK · TRAINING CLASS</small></div>
+    <div class="spec"><span>ENGINE</span><b>Single piston</b></div><div class="spec"><span>PROPULSION</span><b>Fixed-pitch propeller</b></div><div class="spec"><span>FLIGHT MODE</span><b>Free flight</b></div>
+    <div class="paneldivider"></div>
+    <label class="control-label">ENGINE POWER <span id="powerLabel">65%</span></label><input id="throttle" type="range" min="0" max="100" value="65">
+    <label class="control-label">FLAPS <span id="flapLabel">0°</span></label><input id="flaps" type="range" min="0" max="3" value="0">
+    <div class="quick-actions"><button id="gearBtn" class="smallbtn active">▣ GEAR DOWN</button><button id="pauseBtn" class="smallbtn">Ⅱ PAUSE</button></div>
+    <button id="resetBtn" class="primary">↻ RESET FLIGHT</button>
+  </div>
+  <div class="bottomleft glass"><div class="eyebrow">NAVIGATION</div><div class="navrow"><span>POSITION</span><b id="pos">RUNWAY · 09</b></div><div class="navrow"><span>WIND</span><b>270° / 04 KT</b></div><div class="navrow"><span>VISIBILITY</span><b>10 KM</b></div></div>
+  <div class="bottomcenter"><div class="modepill"><span class="dot green"></span> FREE FLIGHT <span class="sep">|</span> EXTERNAL VIEW</div><div class="hint">W / S PITCH&nbsp;&nbsp; A / D ROLL&nbsp;&nbsp; Q / E YAW&nbsp;&nbsp; SHIFT / CTRL POWER</div></div>
+  <div class="bottomright"><button class="viewbtn selected" data-view="chase">CHASE</button><button class="viewbtn" data-view="orbit">ORBIT</button><button class="viewbtn" data-view="cockpit">COCKPIT</button></div>
+  <div class="touch-controls" id="touchControls"><div class="stick" id="stick"><div class="sticknub" id="sticknub"></div><small>FLIGHT</small></div><div class="touch-right"><button id="touchUp">▲</button><button id="touchDown">▼</button><button id="touchYawL">↶</button><button id="touchYawR">↷</button></div></div>
+  <div class="crosshair"><span></span><i></i></div>
+  <div class="toast" id="toast">SYSTEM INITIALIZED</div>
+  <div class="modal hidden" id="settings"><div class="modalcard"><button class="close" id="closeSettings">×</button><div class="eyebrow">SIMULATOR SETTINGS</div><h2>Flight environment</h2><label>GRAPHICS QUALITY</label><select id="quality"><option value="high">High</option><option value="medium">Balanced</option><option value="low">Performance</option></select><p>Este é um protótipo experimental de simulação recreativa. O modelo de voo é simplificado e não serve para treinamento ou operação de aeronaves reais.</p></div></div>
+</div>
+<script type="module" src="app.js"></script>
+</body></html>

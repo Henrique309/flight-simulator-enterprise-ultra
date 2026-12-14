@@ -1,0 +1,29 @@
+FLIGHT SIMULATOR ENTERPRISE — ULTRA (PROTÓTIPO)
+
+COMO PUBLICAR
+1. Extraia este ZIP.
+2. Envie TODOS os arquivos e a pasta assets para a raiz do repositório GitHub.
+3. GitHub > Settings > Pages > Deploy from a branch > main > /(root) > Save.
+4. Aguarde a publicação e abra o endereço fornecido pelo GitHub Pages.
+
+CONTROLES
+Desktop:
+W/S = nariz para cima/baixo
+A/D = inclinação lateral
+Q/E = guinada
+SHIFT/CTRL = aumentar/reduzir potência
+Painel direito = potência, flaps, trem de pouso, pausa e reset.
+CHASE / ORBIT / COCKPIT = câmeras.
+
+Android:
+Use o joystick virtual para controlar arfagem e rolagem.
+Botões direcionais à direita controlam arfagem e guinada.
+Ajuste potência e flaps pelos controles no painel.
+
+REQUISITOS
+Conexão com internet para carregar Three.js pelo CDN.
+O projeto usa WebGL e pode exigir um aparelho Android com suporte adequado.
+Para instalar como PWA, publique em HTTPS pelo GitHub Pages e use "Adicionar à tela inicial".
+
+LIMITAÇÕES IMPORTANTES
+Este é um protótipo 3D recreativo com dinâmica de voo simplificada e aeronave construída por geometria 3D. Não possui aerodinâmica certificada, navegação real, tráfego aéreo, aeroportos reais ou modelos externos de alta fidelidade. Não é ferramenta de treinamento nem deve ser usado para operar aeronaves reais.
